@@ -5,5 +5,10 @@ En Colombia, 1,900 mujeres adolescentes mueren al año durante el embarazo, part
 ***
 
 **Hiroshi Mendoza Shiina**
+***
+
 **Darly Llineth Ospina Montoya**
+***
+
 **Cristian Santiago Ruiz**
+***
