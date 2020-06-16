@@ -1,6 +1,6 @@
 **Diagrama del espina de pescado.**
 
-
+![](https://sites.google.com/site/redes5semanticas2018/espina-de-pescado)
 
 **Situación del problema**
 
