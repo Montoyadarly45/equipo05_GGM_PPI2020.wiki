@@ -1,3 +1,6 @@
+
+
+
 **Diagrama del espina de pescado.**
 
 
