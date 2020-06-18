@@ -14,7 +14,7 @@ decisiones por el poco conocimiento respecto a esos temas. Aún en pleno siglo X
 Los interesados en nuestro proyecto son los colegios a la hora de dar orientaciones de prevención sexual a los estudiantes, además los grupos de apoyo de parejas con embarazos a temprana edad, los grupos de apoyo a personas con enfermedades de transmisión sexual debido a que en nuestra página se van a mostrar estadísticas de embarazos y como llevarlo y formas de prevenir el contagio de enfermedades de transmisión sexual. 
 
 **Visión del producto**
-En este proyecto básicamente se brindará información al usuario acerca de varios temas como lo son las enfermedades de transmisión sexual, métodos anticonceptivos y consejos para la satisfacción sexual tanto para hombre como para mujer.
+Es un servicio orientado los usuarios que tienen la necesidad de aprender acerca de varios temas de la sexualidad como lo son las enfermedades de transmisión sexual, los métodos anticonceptivos y la exploración de sustancias y zonas erógenas,  se llama "sexo sano, vida sana" y es un tipo de proyecto informativo que beneficia a la comunidad enseñando conceptos importantes a la hora de empezar la vida sexual, a diferencia de las clases de educación sexual comunes en los colegios, nuestro producto va a tocar temas más a fondo debido a que vamos a hablar sin tapujos ni tabús.   
 
 ***
 
