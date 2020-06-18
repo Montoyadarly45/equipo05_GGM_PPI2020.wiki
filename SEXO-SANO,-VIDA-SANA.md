@@ -3,7 +3,7 @@
 
 **Diagrama del espina de pescado.**
 
-
+![](https://raw.githubusercontent.com/Montoyadarly45/equipo05_GGM_PPI2020/master/Diagrama.png)
 
 **Situación del problema**
 
