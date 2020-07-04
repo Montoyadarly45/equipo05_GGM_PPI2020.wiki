@@ -14,7 +14,7 @@ decisiones por el poco conocimiento respecto a esos temas. Aún en pleno siglo X
 Los interesados en nuestro proyecto son los colegios a la hora de dar orientaciones de prevención sexual a los estudiantes, además los grupos de apoyo adolescente debido a que hablaremos acerca de métodos anticonceptivos y cómo evitar contagios de enfermedades de transmisión sexual. 
 
 **Visión del producto**
-Es un servicio orientado los usuarios que tienen la necesidad de aprender acerca de varios temas de la sexualidad como lo son las enfermedades de transmisión sexual, los métodos anticonceptivos y la exploración de sustancias y zonas erógenas,  se llama "sexo sano, vida sana" y es un tipo de proyecto informativo que beneficia a la comunidad enseñando conceptos importantes a la hora de empezar la vida sexual, a diferencia de las clases de educación sexual comunes en los colegios, nuestro producto va a tocar temas más a fondo debido a que vamos a hablar sin censura.  
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/interesados.jpeg) 
 
 ***
 
