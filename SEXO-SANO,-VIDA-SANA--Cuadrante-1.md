@@ -13,6 +13,8 @@ decisiones por el poco conocimiento respecto a esos temas. Aún en pleno siglo X
 **Identificación de los interesados**
 Los interesados en nuestro proyecto son los colegios a la hora de dar orientaciones de prevención sexual a los estudiantes, además los grupos de apoyo adolescente debido a que hablaremos acerca de métodos anticonceptivos y cómo evitar contagios de enfermedades de transmisión sexual. 
 
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Identificaci%C3%B3n%20de%20los%20interesados.png)
+
 **Visión del producto**
 
 
