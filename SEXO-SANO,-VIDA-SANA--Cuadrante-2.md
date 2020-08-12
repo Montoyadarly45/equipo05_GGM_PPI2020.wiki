@@ -9,5 +9,8 @@
 
 **Historial de usuarios**
 
-
 ![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Historial%20de%20usuarios%20.png)
+
+**Criterios de Aceptación**
+
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Scrum.png)
