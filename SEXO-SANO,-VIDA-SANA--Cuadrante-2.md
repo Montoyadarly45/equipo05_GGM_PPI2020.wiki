@@ -1,9 +1,11 @@
 **Prototipo sucio o de baja fidelidad**
 
-![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Prot.baja.1.jpg)
-![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Prot.baja.2.jpg)
-![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Prot.baja.3.jpg)
-![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Prot.baja.jpg)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Inicio.png)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Clientes.png)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Quienes%20Somos.png)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Servicios.png)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Servicios.1.png)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Contacto.png)
 
 **Historial de usuarios**
 
