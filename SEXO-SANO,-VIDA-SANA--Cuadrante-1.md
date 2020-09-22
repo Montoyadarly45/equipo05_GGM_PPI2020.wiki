@@ -18,12 +18,12 @@ Los interesados en nuestro proyecto son los colegios a la hora de dar orientacio
 **Visión del producto**
 
 
-![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/interesados.jpeg) 
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_wiki/interesados.jpeg) 
 
 
 **Validación**
 
-![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Validaciones.1.jpg)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_wiki/Validaciones.1.jpg)
 
 ***
 
