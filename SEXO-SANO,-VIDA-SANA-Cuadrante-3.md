@@ -4,7 +4,7 @@
 
 ## Modelo relacional
 
-![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_wiki/Modelo%20Relacional%20PPI.docx)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_wiki/Modelo%20Relacional.png)
 
 ## Base de datos
 
@@ -13,5 +13,6 @@ https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_w
 
 ## Inventario de servicios
 
-![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_wiki/Inventario%20de%20Servicios.docx)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_wiki/Inventario%20de%20servicios.1.png)
+![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_wiki/Inventario%20de%20servicios.2.png)
 
