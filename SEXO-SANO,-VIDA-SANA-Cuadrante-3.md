@@ -16,3 +16,7 @@ https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_w
 ![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_wiki/Inventario%20de%20servicios.1.png)
 ![](https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_wiki/Inventario%20de%20servicios.2.png)
 
+## Video 
+
+[https://www.youtube.com/watch?v=DjfFfAiAnvc&feature=youtu.be&ab_channel=Darlymontoya](https://www.youtube.com/watch?v=DjfFfAiAnvc&feature=youtu.be&ab_channel=Darlymontoya)
+
