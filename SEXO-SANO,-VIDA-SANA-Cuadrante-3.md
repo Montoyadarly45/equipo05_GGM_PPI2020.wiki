@@ -18,5 +18,5 @@ https://github.com/Montoyadarly45/equipo05_GGM_PPI2020/blob/master/Informacion_w
 
 ## Video 
 
-[https://www.youtube.com/watch?v=DjfFfAiAnvc&feature=youtu.be&ab_channel=Darlymontoya](https://www.youtube.com/watch?v=DjfFfAiAnvc&feature=youtu.be&ab_channel=Darlymontoya)
+[https://youtu.be/ngpZYXwBOfQ](https://youtu.be/ngpZYXwBOfQ)
 
